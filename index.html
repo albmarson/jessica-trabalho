@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pontos de Apoio - Luxor Las Vegas</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #e8e8e8; display: flex; justify-content: center; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  .card { width: 500px; border-radius: 22px; overflow: hidden; box-shadow: 0 6px 32px rgba(0,0,0,0.18); }
+
+  /* HEADER */
+  .header { background: linear-gradient(135deg, #0f0a4a, #1e15a0); padding: 24px 24px 20px; text-align: center; }
+  .header .brand { font-size: 11px; font-weight: 700; color: #8b95d8; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+  .header h1 { color: #fff; font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+  .header .subtitle { color: #c0c8f0; font-size: 13px; }
+  .header .hotel-badge { display: inline-block; margin-top: 10px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #fff; font-weight: 500; }
+
+  /* LEGEND */
+  .legend { background: #1e15a0; padding: 10px 20px; display: flex; gap: 16px; justify-content: center; border-top: 1px solid rgba(255,255,255,0.1); }
+  .legend-item { display: flex; align-items: center; gap: 5px; font-size: 11px; color: #c0c8f0; }
+  .legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+  .ld-walk { background: #34c97a; }
+  .ld-uber { background: #f5a623; }
+
+  /* BODY */
+  .body { background: #fff; padding: 18px 20px 20px; }
+  .section-label { font-size: 10px; font-weight: 800; color: #999; letter-spacing: 0.12em; text-transform: uppercase; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1.5px solid #f0f0f0; display: flex; align-items: center; gap: 6px; }
+  .section-label:first-child { margin-top: 0; }
+  .section-label span { font-size: 15px; }
+
+  .item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f7f7f7; }
+  .item:last-child { border-bottom: none; }
+  .icon-wrap { width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 19px; }
+  .ic-pharma  { background: #e2f5ee; }
+  .ic-store   { background: #e6f1fb; }
+  .ic-atm     { background: #fff4e0; }
+  .ic-tech    { background: #eeedfe; }
+  .ic-hotel   { background: #f1f0ec; }
+
+  .item-content { flex: 1; }
+  .item-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 3px; }
+  .item-name { font-size: 14px; font-weight: 700; color: #111; }
+
+  .times { display: flex; gap: 5px; flex-wrap: wrap; }
+  .time-badge { display: flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 8px; }
+  .tb-walk { background: #e6f9ef; color: #1a7a4e; }
+  .tb-uber { background: #fff3e0; color: #9a5a00; }
+  .tb-24h  { background: #e8f0fe; color: #1a4fa3; }
+  .time-badge .icon { font-size: 11px; }
+
+  .item-detail { font-size: 12px; color: #777; line-height: 1.5; }
+
+  /* TIP */
+  .tip { background: #fffbf0; border: 1.5px solid #f5d87a; border-radius: 12px; padding: 10px 14px; margin-top: 16px; display: flex; gap: 9px; align-items: flex-start; }
+  .tip-icon { font-size: 17px; flex-shrink: 0; }
+  .tip p { font-size: 12px; color: #7a5200; line-height: 1.6; }
+  .tip strong { color: #5a3a00; }
+
+  /* FOOTER */
+  .footer { background: #f5f5f7; text-align: center; padding: 13px 16px; font-size: 11px; color: #aaa; border-top: 1px solid #eee; }
+  .footer strong { color: #1a1060; }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="header">
+    <div class="brand">2S Inovações Tecnológicas · Cisco Live 2026</div>
+    <h1>📍 Pontos de Apoio</h1>
+    <div class="subtitle">Lojas, farmácias e serviços próximos</div>
+    <div class="hotel-badge">🏨 Hotel Luxor · Las Vegas Strip</div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot ld-walk"></div> A pé</div>
+    <div class="legend-item"><div class="legend-dot ld-uber"></div> De Uber</div>
+  </div>
+
+  <div class="body">
+
+    <!-- FARMÁCIAS -->
+    <div class="section-label"><span>💊</span> Farmácias</div>
+
+    <div class="item">
+      <div class="icon-wrap ic-pharma">💊</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">Walgreens</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> 15 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 3 min</span>
+            <span class="time-badge tb-24h">24h</span>
+          </div>
+        </div>
+        <div class="item-detail">Soro fisiológico, protetor solar, remédios, água e snacks. Preços bem mais baratos que o hotel.</div>
+        <div class="item-address" onclick="copyAddress('3765 Las Vegas Blvd S, Las Vegas, NV 89109', this)">📌 3765 Las Vegas Blvd S, Las Vegas, NV 89109 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="icon-wrap ic-pharma">💊</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">CVS Pharmacy</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> 18 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 3 min</span>
+            <span class="time-badge tb-24h">24h</span>
+          </div>
+        </div>
+        <div class="item-detail">Perto do Park MGM. Medicamentos, cosméticos, snacks e bebidas.</div>
+        <div class="item-address" onclick="copyAddress('3758 Las Vegas Blvd S, Las Vegas, NV 89109', this)">📌 3758 Las Vegas Blvd S, Las Vegas, NV 89109 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <!-- CONVENIÊNCIA -->
+    <div class="section-label"><span>🏪</span> Conveniência</div>
+
+    <div class="item">
+      <div class="icon-wrap ic-store">⛽</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">ampm</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> 5 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 1 min</span>
+          </div>
+        </div>
+        <div class="item-detail">Logo ao lado do Luxor. Snacks, bebidas e itens básicos. Preços razoáveis para a Strip.</div>
+        <div class="item-address" onclick="copyAddress('3900 Las Vegas Blvd S, Las Vegas, NV 89119', this)">📌 3900 Las Vegas Blvd S, Las Vegas, NV 89119 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="icon-wrap ic-hotel">🌙</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">Luxor 24/7 (loja interna)</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> 2 min</span>
+            <span class="time-badge tb-24h">24h</span>
+          </div>
+        </div>
+        <div class="item-detail">Dentro do hotel. Prático para emergências noturnas, mas preços bem salgados.</div>
+        <div class="item-address" onclick="copyAddress('3900 Las Vegas Blvd S, Las Vegas, NV 89119', this)">📌 3900 Las Vegas Blvd S (Luxor Hotel), Las Vegas, NV 89119 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <!-- CAIXA ELETRÔNICO -->
+    <div class="section-label"><span>🏧</span> Caixa Eletrônico</div>
+
+    <div class="item">
+      <div class="icon-wrap ic-atm">🏦</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">Bank of America ATM</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> 20 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 4 min</span>
+          </div>
+        </div>
+        <div class="item-detail">4º andar do M&M World. <strong>Taxa de só $4,99</strong> — a mais barata da Strip. Evite os ATMs dos cassinos (taxas de $10–15). Aberto 9h–meia-noite.</div>
+        <div class="item-address" onclick="copyAddress('3785 Las Vegas Blvd S, Las Vegas, NV 89109', this)">📌 3785 Las Vegas Blvd S (M&M World, 4º andar), Las Vegas, NV 89109 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <!-- LOJAS GRANDES -->
+    <div class="section-label"><span>🛒</span> Lojas (de Uber)</div>
+
+    <div class="item">
+      <div class="icon-wrap ic-store">🛒</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">Walmart Supercenter</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> ~55 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 10 min</span>
+          </div>
+        </div>
+        <div class="item-detail">Tudo com preço justo: roupas, alimentos, farmácia, eletrônicos. Aberto 6h–23h.</div>
+        <div class="item-address" onclick="copyAddress('4505 W Tropicana Ave, Las Vegas, NV 89103', this)">📌 4505 W Tropicana Ave, Las Vegas, NV 89103 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="icon-wrap ic-tech">💻</div>
+      <div class="item-content">
+        <div class="item-top">
+          <span class="item-name">Best Buy</span>
+          <div class="times">
+            <span class="time-badge tb-walk"><span class="icon">🚶</span> ~60 min</span>
+            <span class="time-badge tb-uber"><span class="icon">🚗</span> 15 min</span>
+          </div>
+        </div>
+        <div class="item-detail">Eletrônicos, adaptadores universais, carregadores e cabos. Seg–Sáb 10h–21h · Dom 11h–19h.</div>
+        <div class="item-address" onclick="copyAddress('3820 S Maryland Pkwy, Las Vegas, NV 89119', this)">📌 3820 S Maryland Pkwy, Las Vegas, NV 89119 <span class="copy-hint">toque para copiar</span></div>
+      </div>
+    </div>
+
+    <div class="tip">
+      <div class="tip-icon">⚠️</div>
+      <p><strong>Dica de ouro:</strong> Evite sacar dinheiro nos caixas dentro dos cassinos — taxas chegam a $10–15 por operação. O ATM do M&M World cobra apenas $4,99 e fica a 20 minutos a pé pela Strip!</p>
+    </div>
+
+  </div>
+
+  <div class="footer"><strong>2S · Mais que tecnologia</strong> &nbsp;·&nbsp; Las Vegas, maio/junho 2026</div>
+</div>
+</body>
+</html>
